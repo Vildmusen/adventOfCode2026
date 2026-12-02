@@ -7,6 +7,7 @@ public static class Day2
         List<char> lettersButRepeating = ['r', 'o', 'y', 'g', 'b', 'v', 'r', 'o', 'y', 'g', 'b', 'v'];
         Dictionary<(char, char), int> distances = [];
 
+        // make a dict with all distances calculated
         foreach (var letter in lettersButRepeating[0..6])
         {
             foreach (var otherletter in lettersButRepeating[0..6])
@@ -32,13 +33,16 @@ public static class Day2
 
         var bestDistance = 0;
 
+        // each letters count * 6
         foreach (var letter in lettersButRepeating[0..6])
         {
             var count = input.Count(letter);
             bestDistance += count * 6;
         }
 
-        // this works because i don't have any y's in my input :)
+        // and then remove any bad steps because of "switching" to a new letter
+        // this works because i don't have any y's in my input. If it was only -1 per switch of letter I should have used (count - 1)  :)
+        // otherwise i would have to check how worse the switch step is... 
         bestDistance -= input.Distinct().Count(); 
 
         return (distance, bestDistance);
