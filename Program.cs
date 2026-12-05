@@ -5,4 +5,5 @@ totalTime += SolveTime.Track(Day1.Solve, "Day 1");
 totalTime += SolveTime.Track(Day2.Solve, "Day 2");
 totalTime += SolveTime.Track(Day3.Solve, "Day 3");
 totalTime += SolveTime.Track(Day4.Solve, "Day 4");
+totalTime += SolveTime.Track(Day5.Solve, "Day 5");
 Console.WriteLine($"¤¤¤¤¤¤¤¤¤¤¤¤¤ Total Time: {totalTime}ms");
