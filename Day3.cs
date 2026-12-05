@@ -1,7 +1,3 @@
-using System.IO.Compression;
-using System.Runtime.Serialization;
-using System.Transactions;
-
 namespace adventOfCode2026;
 
 public static class Day3
