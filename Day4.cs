@@ -1,6 +1,3 @@
-using System.ComponentModel;
-using System.ComponentModel.DataAnnotations;
-
 namespace adventOfCode2026;
 
 public static class Day4
@@ -63,14 +60,12 @@ public static class Day4
     {
         for (int i = 0; i < sections[0].Length; i++)
         {
-            var same = "";
-
-            foreach (var section in sections)
-            {
-                same += section[i];
-            }
-
-            if (same.Where(l => l != '?').Distinct().Count() > 1)
+            var charCount = sections
+                .Select(section => section[i])
+                .Distinct()
+                .Count(letter => letter != '?');
+            
+            if (charCount > 1)
             {
                 return false;
             }
