@@ -4,7 +4,7 @@ namespace adventOfCode2026;
 
 public class SolveTime
 {
-    public static long Track(Func<(int, int)> method, string name)
+    public static long Track<T1, T2>(Func<(T1, T2)> method, string name)
     {
         var timer = new Stopwatch();
 
